@@ -468,74 +468,42 @@
             color: #a78bfa;
         }
 
-        /* Projects Section */
-        .projects-grid {
+        /* Industries Section */
+        .industries-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(3, 1fr);
             gap: 40px;
         }
 
-        .project-card {
+        .industry-card {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 24px;
-            overflow: hidden;
+            padding: 40px;
             transition: all 0.4s;
+            cursor: pointer;
         }
 
-        .project-card:hover {
+        .industry-card:hover {
             background: rgba(255, 255, 255, 0.05);
             transform: translateY(-8px);
             border-color: rgba(99, 102, 241, 0.5);
         }
 
-        .project-header {
-            background: linear-gradient(135deg, #6366f1, #8b5cf6);
-            padding: 32px;
-        }
-
-        .project-header h3 {
-            font-size: 24px;
-            margin-bottom: 8px;
-        }
-
-        .project-type {
-            opacity: 0.9;
-            font-size: 14px;
-        }
-
-        .project-body {
-            padding: 32px;
-        }
-
-        .project-body p {
-            color: #a3a3a3;
-            line-height: 1.7;
+        .industry-icon {
+            font-size: 48px;
             margin-bottom: 20px;
         }
 
-        .project-highlights h4 {
-            font-size: 16px;
-            margin-bottom: 12px;
+        .industry-card h3 {
+            font-size: 24px;
+            margin-bottom: 16px;
             color: #ffffff;
         }
 
-        .project-highlights ul {
-            list-style: none;
-            margin-bottom: 20px;
-        }
-
-        .project-highlights li {
-            padding: 6px 0;
+        .industry-card p {
             color: #a3a3a3;
-            font-size: 14px;
-        }
-
-        .project-highlights li::before {
-            content: "✓ ";
-            color: #14b8a6;
-            font-weight: bold;
-            margin-right: 8px;
+            line-height: 1.7;
         }
 
         /* Contact Section */
@@ -681,12 +649,8 @@
 
         /* Responsive */
         @media (max-width: 1024px) {
-            .services-grid {
+            .services-grid, .industries-grid {
                 grid-template-columns: repeat(2, 1fr);
-            }
-            
-            .projects-grid {
-                grid-template-columns: 1fr;
             }
         }
 
@@ -720,6 +684,7 @@
             }
 
             .services-grid,
+            .industries-grid,
             .team-grid,
             .footer-content {
                 grid-template-columns: 1fr;
@@ -777,7 +742,7 @@
                 <li><a href="#clients">Clients</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#team">Team</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li><a href="#industries">Industries</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="mobile-menu" id="mobileMenu">
@@ -979,105 +944,69 @@
         </div>
     </section>
 
-    <section id="sectors">
+    <section id="industries">
         <div class="container">
             <div class="section-header fade-in">
                 <h2>Industries We Serve</h2>
                 <p>Delivering AI and technology solutions across diverse sectors</p>
             </div>
-            <div class="services-grid">
-                <div class="service-card fade-in">
-                    <div class="service-icon">🏦</div>
-                    <h3>Financial Services</h3>
-                    <p>Identity verification systems, fraud detection, risk assessment, automated compliance, and intelligent financial analytics platforms.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">KYC/AML</span>
-                        <span class="tech-tag">Computer Vision</span>
-                        <span class="tech-tag">Risk Analytics</span>
-                    </div>
+            <div class="industries-grid">
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">🏦</div>
+                    <h3>Finance & Banking</h3>
+                    <p>KYC systems, fraud detection, and automated compliance solutions for financial institutions.</p>
                 </div>
 
-                <div class="service-card fade-in">
-                    <div class="service-icon">✈️</div>
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">✈️</div>
                     <h3>Aviation & Healthcare</h3>
-                    <p>Medical assistance systems, crew health management, compliance support, and specialized healthcare AI solutions for aviation professionals.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Healthcare AI</span>
-                        <span class="tech-tag">Chatbots</span>
-                        <span class="tech-tag">Medical NLP</span>
-                    </div>
+                    <p>Medical AI assistants and specialized healthcare solutions for aviation professionals.</p>
                 </div>
 
-                <div class="service-card fade-in">
-                    <div class="service-icon">🏭</div>
-                    <h3>Manufacturing & Production</h3>
-                    <p>Smart automation, quality control systems, production optimization, predictive maintenance, and operational efficiency platforms.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">IoT</span>
-                        <span class="tech-tag">Automation</span>
-                        <span class="tech-tag">Quality AI</span>
-                    </div>
-                </div>
-
-                <div class="service-card fade-in">
-                    <div class="service-icon">💼</div>
-                    <h3>Human Resources & Talent</h3>
-                    <p>Intelligent recruitment platforms, career development tools, candidate matching systems, and automated interview preparation solutions.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Matching AI</span>
-                        <span class="tech-tag">NLP</span>
-                        <span class="tech-tag">Recommendations</span>
-                    </div>
-                </div>
-
-                <div class="service-card fade-in">
-                    <div class="service-icon">📰</div>
-                    <h3>Media & Content</h3>
-                    <p>Content aggregation platforms, personalized news delivery, automated content curation, and intelligent information management systems.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Content AI</span>
-                        <span class="tech-tag">Personalization</span>
-                        <span class="tech-tag">NLP</span>
-                    </div>
-                </div>
-
-                <div class="service-card fade-in">
-                    <div class="service-icon">📊</div>
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">🏢</div>
                     <h3>Business Intelligence</h3>
-                    <p>Real-time analytics platforms, automated reporting systems, market intelligence tools, and data-driven decision support solutions.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Analytics</span>
-                        <span class="tech-tag">Dashboards</span>
-                        <span class="tech-tag">ML Insights</span>
-                    </div>
+                    <p>Analytics platforms and real-time insights for data-driven decision making.</p>
                 </div>
 
-                <div class="service-card fade-in">
-                    <div class="service-icon">🚀</div>
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">🍯</div>
+                    <h3>Manufacturing</h3>
+                    <p>Quality control automation and production optimization systems.</p>
+                </div>
+
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">💼</div>
+                    <h3>HR & Recruitment</h3>
+                    <p>Career development platforms and intelligent talent matching solutions.</p>
+                </div>
+
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">📰</div>
+                    <h3>Media & Content</h3>
+                    <p>News aggregation and personalized content delivery platforms.</p>
+                </div>
+
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">📊</div>
                     <h3>Project Management</h3>
-                    <p>AI-powered project tracking, risk prediction systems, team productivity optimization, and intelligent resource allocation platforms.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Predictive AI</span>
-                        <span class="tech-tag">Automation</span>
-                        <span class="tech-tag">Analytics</span>
-                    </div>
+                    <p>AI-powered project tracking and risk prediction systems.</p>
                 </div>
 
-                <div class="service-card fade-in">
-                    <div class="service-icon">🔍</div>
-                    <h3>Digital Marketing & SEO</h3>
-                    <p>SEO automation platforms, content optimization systems, search ranking improvement tools, and intelligent digital marketing solutions.</p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">SEO AI</span>
-                        <span class="tech-tag">Content Optimization</span>
-                        <span class="tech-tag">Analytics</span>
-                    </div>
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">🔍</div>
+                    <h3>Digital Marketing</h3>
+                    <p>SEO automation and content optimization solutions.</p>
+                </div>
+
+                <div class="industry-card fade-in">
+                    <div class="industry-icon">🌐</div>
+                    <h3>E-Commerce & Retail</h3>
+                    <p>Recommendation engines and customer behavior analytics.</p>
                 </div>
             </div>
         </div>
     </section>
-  
-
 
     <section id="contact">
         <div class="container">
@@ -1174,12 +1103,11 @@
                     <h4>Company</h4>
                     <a href="#about">About Us</a>
                     <a href="#team">Our Team</a>
-                    <a href="#projects">Projects</a>
+                    <a href="#industries">Industries</a>
                     <a href="#contact">Contact</a>
                 </div>
                 <div class="footer-section">
                     <h4>Our Expertise</h4>
-
                     <p>International Experience</p>
                     <p>Multilingual Team</p>
                     <p>Award-Winning Solutions</p>
